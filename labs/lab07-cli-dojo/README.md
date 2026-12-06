@@ -54,4 +54,4 @@ Screenshots of the console after each block (backup only — the evidence is the
 - 12: expected many hops, got one — NAT in VirtualBox.
 
 ## AI use
-Claude (Anthropic) explained each challenge and gave the commands; I typed challenges 1–19 myself.And Claude help me with 20 task
+Claude (Anthropic) explained each challenge and gave the commands; I typed challenges 1–19 myself. Claude guided me with 20 task and helped to collect evidence
