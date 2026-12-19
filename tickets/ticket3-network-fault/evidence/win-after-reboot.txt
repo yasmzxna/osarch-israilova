@@ -1,0 +1,57 @@
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Link-local IPv6 Address . . . . . : fe80::3247:e866:2701:b97%2
+   IPv4 Address. . . . . . . . . . . : 10.0.2.4
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 10.0.2.1
+
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time=1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 1ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=93ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=95ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=91ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=101ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 91ms, Maximum = 101ms, Average = 95ms
+
+Pinging google.com [142.251.20.100] with 32 bytes of data:
+Reply from 142.251.20.100: bytes=32 time=90ms TTL=128
+Reply from 142.251.20.100: bytes=32 time=96ms TTL=128
+
+Ping statistics for 142.251.20.100:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 90ms, Maximum = 96ms, Average = 93ms
+
+Domain Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Private Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+
+Public Profile Settings: 
+----------------------------------------------------------------------
+State                                 ON
+Ok.
+
+
+No rules match the specified criteria.
+

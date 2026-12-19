@@ -1,0 +1,45 @@
+
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=93ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=91ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=103ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=108ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 91ms, Maximum = 108ms, Average = 98ms
+
+Pinging google.com [142.251.20.100] with 32 bytes of data:
+Reply from 142.251.20.100: bytes=32 time=93ms TTL=128
+Reply from 142.251.20.100: bytes=32 time=90ms TTL=128
+
+Ping statistics for 142.251.20.100:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 90ms, Maximum = 93ms, Average = 91ms
+Non-authoritative answer:
+Server:  UnKnown
+Address:  192.168.0.1
+
+Name:    google.com
+Addresses:  2a00:1450:4001:c17::65
+	  2a00:1450:4001:c17::8b
+	  2a00:1450:4001:c17::64
+	  2a00:1450:4001:c17::66
+	  142.251.20.101
+	  142.251.20.100
+	  142.251.20.139
+	  142.251.20.138
+	  142.251.20.102
+	  142.251.20.113
+
